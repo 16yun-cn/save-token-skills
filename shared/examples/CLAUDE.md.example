@@ -1,0 +1,3 @@
+# Optional Claude Code project memory
+
+When asked to install or configure RTK, code-review-graph, Repomix, or Gitingest, use the `/install-token-tools` skill from `.claude/skills/install-token-tools/` rather than improvising install commands.

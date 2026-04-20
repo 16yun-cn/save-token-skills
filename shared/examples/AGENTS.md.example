@@ -1,0 +1,5 @@
+# Optional Codex repository instructions
+
+When the task is to install or configure RTK, code-review-graph, Repomix, or Gitingest for Claude Code, Codex, or both, prefer the `install-token-tools` skill from `.agents/skills/install-token-tools/`.
+
+Use the skill's bundled scripts and follow the official install paths summarized in its `references/install-matrix.md` file.
